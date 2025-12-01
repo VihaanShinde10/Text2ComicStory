@@ -1,0 +1,17 @@
+# Scene 8 Narration - Jupiter
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+The Juno spacecraft explores Jupiter's atmosphere and interior, making new discoveries. Jupiter's magnetic field and swirling patterns are revealed, helping us understand the planet's evolution. This mission is important because it sheds new light on Jupiter's place in our Solar System.
+
+==================================================
+
+## Original Scene Prompt
+## Scene 8
+Scene 8: Juno Mission
+Narrative Context: The Juno mission provides new insights into Jupiter's atmosphere, magnetic field, and interior, shedding new light on the planet's evolution and place in the Solar System. This scene highlights the significance of the Juno mission, emphasizing its groundbreaking discoveries and contributions to our understanding of Jupiter.
+Visual Description: A close-up of the Juno spacecraft, with Jupiter's atmosphere and magnetic field visible in the background, and the planet's interior visible through a series of complex, swirling patterns. The camera angle is tight, emphasizing the complexity and beauty of the planet's interior, with a warm, golden color palette suggesting the mission's groundbreaking discoveries.
+Style Notes: western comic with a focus on detailed, textured visuals to convey the complexity of Jupiter's interior.
+Continuity: This scene connects to the next by introducing the Juno mission, setting the stage for the conclusion of the story and the lasting impact of Jupiter's exploration.

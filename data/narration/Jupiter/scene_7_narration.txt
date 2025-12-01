@@ -1,0 +1,17 @@
+# Scene 7 Narration - Jupiter
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Pioneer 10 approaches Jupiter, exploring its atmosphere and magnetic field. This mission is a big deal, helping us learn more about the planet. The spacecraft zooms in, sending back valuable information, and we're excited to see what it discovers.
+
+==================================================
+
+## Original Scene Prompt
+## Scene 7
+Scene 7: Spacecraft Exploration
+Narrative Context: The first spacecraft, Pioneer 10, visits Jupiter, providing valuable insights into the planet's atmosphere and magnetic field. This scene depicts the excitement and discovery of the early space missions, highlighting the significance of Jupiter's exploration.
+Visual Description: A dramatic, action-packed scene showing the spacecraft approaching Jupiter, with the planet's atmosphere and magnetic field visible in the background. The camera angle is fast-paced and energetic, emphasizing the excitement and discovery of the mission, with a bright, futuristic color palette suggesting the cutting-edge technology and innovation.
+Style Notes: western comic with a focus on dynamic, thrilling visuals to convey the excitement of the space mission.
+Continuity: This scene connects to the next by introducing the spacecraft exploration, setting the stage for the latest findings and discoveries.

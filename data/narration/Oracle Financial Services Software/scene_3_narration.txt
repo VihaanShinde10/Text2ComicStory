@@ -1,0 +1,17 @@
+# Scene 3 Narration - Oracle Financial Services Software
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Rajesh and his team create Flexcube, a game-changing software. They're excited and proud, knowing it will help the company grow. This moment matters, as Flexcube will attract Oracle's attention and change everything.
+
+==================================================
+
+## Original Scene Prompt
+## Scene 3
+Scene 3: Development of Flexcube
+Narrative Context: This scene highlights the creation of Flexcube, a pivotal moment in the company's history. It serves to showcase the company's innovative capabilities and the product's potential.
+Visual Description: A close-up of a computer screen displaying the Flexcube software, with Rajesh Hukku and his team gathered around, looking excited and proud. The camera angle is tight, focusing on the screen and the team's reactions, with a cool color palette to convey a sense of technology. The team's expressions are thrilled, indicating their accomplishment.
+Style Notes: western comic style with a focus on visual details, using the computer screen to convey the product's features.
+Continuity: This scene connects to the next by introducing Flexcube, which becomes a key factor in the company's success and attracts Oracle's attention.

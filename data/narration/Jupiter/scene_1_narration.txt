@@ -1,0 +1,17 @@
+# Scene 1 Narration - Jupiter
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+The Solar System is forming, and Jupiter is the first planet to take shape. Gas and dust swirl together, creating a huge storm. This is the beginning of an amazing journey, and Jupiter's formation will change everything.
+
+==================================================
+
+## Original Scene Prompt
+## Scene 1
+Scene 1: Formation of the Solar System
+Narrative Context: The story begins with the formation of the Solar System, where Jupiter is the first planet to form. This scene sets the stage for the entire narrative, introducing the solar nebula and the early days of the Solar System.
+Visual Description: A vast, dark space filled with gas and dust, illuminated by the faint glow of the Sun. The solar nebula is depicted as a swirling cloud of particles, with Jupiter's core beginning to form at the center. The camera angle is wide, showing the enormity of the solar nebula, with a warm color palette suggesting the energy and heat of the formation process.
+Style Notes: western comic with a focus on dynamic, swirling patterns to convey the energy of the solar nebula.
+Continuity: This scene connects to the next by introducing the solar nebula and Jupiter's formation, setting the stage for the planet's migration and evolution.
