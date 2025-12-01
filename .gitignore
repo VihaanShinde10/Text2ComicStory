@@ -26,7 +26,7 @@ wheels/
 # Environment variables
 .env
 .history/
-
+.venv/
 # Logs
 *.log
 logs/
