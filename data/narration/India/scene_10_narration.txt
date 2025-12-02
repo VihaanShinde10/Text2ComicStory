@@ -1,0 +1,17 @@
+# Scene 10 Narration - India
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98358, Requested 2604. Please try again in 13m51.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 10
+Scene 10: Modern India and Its Legacy
+Narrative Context: The story concludes with a look at modern India, a country that has made significant strides in technology, economy, and social reforms. This scene highlights the resilience and diversity of the Indian people, as they navigate the challenges of the 21st century.
+Visual Description: A wide shot of a modern Indian city, with skyscrapers, cars, and people from different backgrounds going about their daily lives. The background shows a bright, sunny sky, with a few clouds and a plane flying overhead. The camera angle is from a slight height, looking down on the city, emphasizing its energy and dynamism.
+Style Notes: western comic style with a focus on vibrant colors, dynamic compositions, and a sense of movement and energy to convey the optimism and potential of modern India.
+Continuity: This scene follows the previous one by showing the legacy of India's history and the continued development of its society and culture.

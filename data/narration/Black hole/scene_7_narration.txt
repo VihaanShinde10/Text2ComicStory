@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-Scientists are cheering and hugging each other! They just detected gravitational waves for the first time. This is a big deal - it proves a key part of Einstein's theory. Everyone is excited because it's a major breakthrough in understanding the universe.
+The first image of a black hole appears, a glowing ring around a dark center. Scientists are thrilled, their hard work paying off. This moment is huge, proving black holes are real and changing our understanding of the universe forever.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 7
-Scene 7: The First Direct Detection of Gravitational Waves
-Narrative Context: This scene marks a major milestone in the story, as the LIGO Scientific Collaboration and the Virgo collaboration announce the first direct detection of gravitational waves. It serves to illustrate the culmination of decades of research and the significance of this discovery.
-Visual Description: A wide shot of a modern research facility, with scientists cheering and hugging each other as they look at data on screens. The background is a large, circular room with a dome-shaped ceiling, filled with stars and celestial maps. The lighting is bright and celebratory, with a sense of excitement and achievement. The camera angle is high, emphasizing the scope of the discovery.
-Style Notes: western comic with a focus on dynamic compositions and expressive character reactions
-Continuity: This scene connects to the next by showcasing the impact of the discovery and the excitement of the scientific community.
+Scene 7: The First Image of a Black Hole
+Narrative Context: The story reaches its climax with the release of the first image of a black hole by the Event Horizon Telescope, a historic moment that provides visual evidence of these phenomena. This scene is a culmination of the narrative, showcasing the power of human curiosity and scientific collaboration.
+Visual Description: A stunning, cosmic scene shows the first image of a black hole, with a bright, glowing ring surrounding a dark center. The camera angle is a wide shot, with the image filling the frame. The color palette is vibrant, with a mix of colors and lighting that conveys the sense of wonder and awe.
+Style Notes: western comic style with an emphasis on visual representation of complex, cosmic phenomena.
+Continuity: This scene connects to the next by introducing the first image of a black hole, which will have a profound impact on our understanding of the universe.

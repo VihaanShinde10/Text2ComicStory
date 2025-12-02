@@ -1,0 +1,68 @@
+# Complete Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+**Total Scenes:** 10
+
+================================================================================
+
+## Scene 1
+
+In ancient Jerusalem, people are walking and trading. The sun shines down. A group of elders looks concerned, discussing something important. This moment sets the stage for the Jewish people's history and culture, and what happens next will change everything.
+
+--------------------------------------------------
+
+## Scene 2
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1103. Please try again in 6m5.472s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 3
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1105. Please try again in 6m7.2s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 4
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1094. Please try again in 5m57.696s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 5
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1108. Please try again in 6m9.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 6
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1093. Please try again in 5m56.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 7
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1100. Please try again in 6m2.88s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 8
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1110. Please try again in 6m11.52s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 9
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1101. Please try again in 6m3.744s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 10
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1111. Please try again in 6m12.383999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+

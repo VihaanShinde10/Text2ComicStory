@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-In the Kuru kingdom, King Shantanu rules with wisdom. His son Bhishma stands tall, proud and loyal. The kingdom is peaceful and grand, with a beautiful palace and gardens. This is where the epic story of Mahabharata begins, setting the stage for a great adventure.
+In a grand palace, King Shantanu and his son Devavrata stand together. Devavrata looks determined, while the king appears wise. This moment matters because it sets the stage for a big struggle between families. The kingdom's future is at stake, and important decisions are being made right now.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 1
-Scene 1: Introduction to the Kuru Kingdom
-Narrative Context: The story begins with the introduction of the Kuru kingdom, setting the stage for the epic tale of the Mahabharata. This scene serves to establish the royal family and their kingdom.
-Visual Description: A wide shot of the Kuru kingdom, with King Shantanu sitting on his throne, surrounded by his son Devavrata (Bhishma) and other royal family members. The scene is set in a grand, sun-lit palace with intricate architecture and lush green gardens. Bhishma stands tall, looking proud and loyal, while the king looks wise and just. The atmosphere is peaceful, with a warm color palette.
-Style Notes: western comic with emphasis on grandeur and majesty
-Continuity: This scene connects to the next by introducing the main characters and setting, paving the way for the story to unfold.
+Scene 1: Introduction to the Kuru Family
+Narrative Context: The story begins with the introduction of the Kuru family, setting the stage for the epic tale of the Mahabharata. This scene serves to establish the main characters and their relationships.
+Visual Description: A grand, sunlit palace in Hastinapura, with King Shantanu and his son Devavrata standing in the courtyard, surrounded by lush greenery and vibrant flowers. Devavrata looks determined, while King Shantanu appears wise and just. The camera angle is wide, showing the expansive palace and the characters' positioning, with a warm color palette and soft lighting conveying a sense of peace and prosperity.
+Style Notes: western comic with emphasis on detailed architecture and character designs
+Continuity: This scene connects to the next by introducing the main characters and setting, laying the foundation for the story's progression.

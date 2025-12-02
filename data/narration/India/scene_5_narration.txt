@@ -1,0 +1,17 @@
+# Scene 5 Narration - India
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98359, Requested 2623. Please try again in 14m8.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 5
+Scene 5: The Mughal Empire and Akbar's Reign
+Narrative Context: The story moves forward to the Mughal Empire, a period of significant cultural, architectural, and artistic achievements in Indian history. This scene highlights Akbar's tolerance and administrative skills, which played a crucial role in shaping a unified and diverse India.
+Visual Description: A bird's-eye view of the Taj Mahal, with Akbar standing in front of it, looking up at the monument with a sense of pride and wonder. The background shows a bustling city, with people from different cultures and religions going about their daily lives. The sun is high, casting a bright, white light over the scene. The camera angle is directly overhead, emphasizing the monument's beauty and the city's diversity.
+Style Notes: western comic style with a focus on intricate details, ornate patterns, and a rich color palette to convey the Mughal Empire's cultural and artistic achievements.
+Continuity: This scene connects to the previous one by showing the continued development of Indian society and culture.

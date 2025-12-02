@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-Scientists are working hard to understand black holes. They study data and look at stars on big screens. This research is important because it helps us learn about the universe and how black holes work. It's an exciting time for space discovery!
+Scientists are celebrating a big discovery, feeling happy and proud. They've learned a lot about black holes and how they work. This knowledge is helping us understand the universe better, and it's an exciting time for space exploration. New discoveries are happening now!
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 9
-Scene 9: Understanding Black Hole Properties and Behaviors
-Narrative Context: This scene showcases the current understanding of black hole properties and behaviors, highlighting the significance of the discoveries and the ongoing research. It serves to illustrate the progression of black hole physics and the understanding of these mysterious objects.
-Visual Description: A wide shot of a modern research facility, with scientists working on computers and looking at data on screens. The background is a large, circular room with a dome-shaped ceiling, filled with stars and celestial maps. The lighting is bright and futuristic, with a sense of excitement and discovery. The camera angle is high, emphasizing the scope of the research.
-Style Notes: western comic with a focus on futuristic settings and dynamic compositions
-Continuity: This scene connects to the next by showcasing the ongoing research and the significance of the discoveries.
+Scene 9: The Legacy of Black Hole Research
+Narrative Context: The story nears its conclusion, as the legacy of black hole research is reflected upon, highlighting its impact on our understanding of space, time, and the fundamental laws of physics. This scene serves as a moment of reflection and appreciation for the scientific journey.
+Visual Description: A dynamic, split-screen scene shows a mix of images, including scientists working together, telescopes and equipment, and cosmic phenomena, with a bright, vibrant color palette. The camera angle is a mix of close-ups and wide shots, capturing the energy and excitement of the scene. The atmosphere is celebratory, with a sense of accomplishment and wonder.
+Style Notes: western comic style with an emphasis on visual representation of complex ideas and emotional expression.
+Continuity: This scene connects to the next by introducing the legacy of black hole research, which will have a lasting impact on the scientific community and beyond.

@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-The Pandavas and Kauravas play a tense game of dice. The Kauravas cheat, and the Pandavas lose everything. This deceitful game changes their fate, leading to exile and a big war. The room is dark and intense, filled with worry and anger.
+The Pandavas struggle to survive in the harsh forest, fighting fierce monsters and battling raging fires. They persevere, determined to reclaim their kingdom. Darkness surrounds them, but they stay strong, ready for their next challenge.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 6
-Scene 6: The Dice Game
-Narrative Context: The dice game is a turning point in the story, marking the beginning of the end of the Pandavas' fortunes. This scene serves to highlight the cunning and deceit of the Kauravas.
-Visual Description: A dark, intense scene, with the Kauravas and the Pandavas seated around a gaming table, surrounded by shadows and ominous lighting. The atmosphere is tense, with a focus on the characters' facial expressions, conveying their emotions. The color palette is muted, with a focus on dark blues and greys.
-Style Notes: western comic with emphasis on tension and suspense
-Continuity: This scene connects to the next by showing the consequences of the dice game, leading to the exile of the Pandavas.
+Scene 6: The Pandavas' Struggle
+Narrative Context: The story continues as the Pandavas face numerous challenges and struggles in the forest, marking their journey towards redemption. This scene serves to introduce the themes of perseverance and determination.
+Visual Description: A gritty and intense scene, with the Pandavas fighting against fierce monsters and harsh weather conditions, surrounded by dark clouds and raging fires. The camera angle is dynamic, with a bird's eye view emphasizing the characters' struggles and determination, and a bold color palette with sharp lighting conveying a sense of energy and action.
+Style Notes: western comic with emphasis on action-packed sequences and dramatic poses
+Continuity: This scene connects to the next by introducing the themes of perseverance and determination, setting the stage for the Pandavas' ultimate victory.

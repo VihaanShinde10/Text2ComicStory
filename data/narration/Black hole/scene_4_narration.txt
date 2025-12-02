@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-Karl Schwarzschild looks at his paper with excitement and curiosity. He's solving Einstein's big puzzle, and it's a breakthrough! This moment changes everything, helping us understand black holes. Schwarzschild's discovery is a big deal, and it will take black hole research to the next level.
+Karl Schwarzschild stands at his window, gazing at the stars in awe. He's just found a solution to Einstein's theory, a crucial step towards understanding black holes. This moment changes everything, and Schwarzschild feels proud and excited. His discovery will help others unlock the secrets of the universe.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 4
-Scene 4: Karl Schwarzschild's Solution
-Narrative Context: This scene showcases Karl Schwarzschild's solution to Einstein's general relativity, which characterized a black hole. It serves to illustrate the progression of black hole research and the contributions of key figures.
-Visual Description: A close-up of Karl Schwarzschild's face as he looks at a piece of paper with a mixture of excitement and curiosity. The background is a blurred version of a wartime hospital, with medical equipment and nurses walking in the background. The lighting is soft and muted, with a sense of quiet contemplation. The camera angle is close, emphasizing Schwarzschild's emotions.
-Style Notes: western comic with a focus on detailed character expressions and subtle background elements
-Continuity: This scene connects to the next by highlighting the significance of Schwarzschild's solution and its impact on black hole research.
+Scene 4: The Schwarzschild Solution
+Narrative Context: Karl Schwarzschild finds the first modern solution of general relativity that characterizes a black hole, a crucial moment in the story. This scene highlights the significance of Schwarzschild's contribution and its impact on the narrative.
+Visual Description: A dramatic, nighttime scene depicts Karl Schwarzschild standing at a window, looking out at the stars, with a look of awe and wonder. The camera angle is a wide shot, with Schwarzschild positioned in the center, surrounded by a dark, starry sky. The atmosphere is contemplative, with a dark blue color palette and soft, moonlit lighting that emphasizes Schwarzschild's emotional response.
+Style Notes: western comic style with an emphasis on atmospheric lighting and emotional expression.
+Continuity: This scene connects to the next by introducing the concept of the Schwarzschild solution, which will be further developed by later scientists.

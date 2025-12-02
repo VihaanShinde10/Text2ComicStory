@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-In a cozy 18th-century study, John Michell and Pierre-Simon Laplace explore a big idea: invisible bodies that trap light. They're curious and excited, changing our understanding of space forever. This moment matters, starting a journey to uncover the secrets of black holes.
+John Michell looks up at the stars, thinking about a big idea: dark stars that are so heavy, not even light can escape. This idea is important because it's the start of something big. It's the beginning of understanding black holes.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 1
-Scene 1: Introduction to the Concept of Black Holes
-Narrative Context: This scene introduces the concept of black holes and sets the stage for the story, showcasing the initial ideas of John Michell and Pierre-Simon Laplace. It serves as the foundation for understanding the historical context of black hole research.
-Visual Description: A wide shot of a 18th-century study room with John Michell and Pierre-Simon Laplace sitting at a desk, surrounded by books and celestial maps. Michell is pointing to a diagram, while Laplace looks intrigued. The room is dimly lit with warm, golden light, and the atmosphere is one of curiosity and discovery. The camera angle is slightly overhead, emphasizing the importance of the moment.
-Style Notes: western comic with a focus on detailed backgrounds and character expressions
-Continuity: This scene connects to the next by introducing the concept of black holes and the key figures involved in its development.
+Scene 1: Introduction to the Concept of Dark Stars
+Narrative Context: The story begins with the introduction of the concept of dark stars by John Michell in the 18th century, setting the foundation for the study of black holes. This scene serves as the starting point for the narrative, establishing the historical context and key characters.
+Visual Description: A serene, moonlit night scene shows John Michell standing in a garden, looking up at the stars with a contemplative expression. The camera angle is a wide shot, with Michell positioned in the center, surrounded by trees and a large, old telescope in the background. The atmosphere is peaceful, with a soft, blue-gray color palette and gentle lighting that highlights Michell's thoughtful face.
+Style Notes: western comic style with an emphasis on historical accuracy and a sense of wonder.
+Continuity: This scene connects to the next by introducing the concept of dark stars, which will be further developed by other scientists.

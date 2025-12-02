@@ -1,0 +1,68 @@
+# Complete Narration - India
+
+**Style:** dramatic
+**Tone:** engaging
+**Total Scenes:** 10
+
+================================================================================
+
+## Scene 1
+
+Modern humans arrive in India, walking towards a new home. They carry basic tools and wear animal hides, looking curious and determined. The Himalayas and Indian Ocean surround them, a vast and exciting landscape to explore. This is where India's story begins, a journey of discovery and growth.
+
+--------------------------------------------------
+
+## Scene 2
+
+People are living in a well-planned city called Mohenjo-daro. They have nice streets and buildings. The city is working well, with merchants selling goods and artisans crafting. This city is special because it shows how smart and organized the Indus Valley people were. They built something amazing.
+
+--------------------------------------------------
+
+## Scene 3
+
+Buddha sits under the Bodhi Tree, teaching his followers. They listen carefully, looking curious and devoted. His words are changing India, spreading a message of peace and kindness. This moment matters, as it shapes Indian thought and spirituality, inspiring a new way of life.
+
+--------------------------------------------------
+
+## Scene 4
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98359, Requested 2604. Please try again in 13m52.031999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 5
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98359, Requested 2623. Please try again in 14m8.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 6
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98359, Requested 2607. Please try again in 13m54.624s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 7
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98358, Requested 2581. Please try again in 13m31.296s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 8
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98358, Requested 2585. Please try again in 13m34.752s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 9
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98358, Requested 2612. Please try again in 13m58.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+
+## Scene 10
+
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98358, Requested 2604. Please try again in 13m51.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--------------------------------------------------
+

@@ -1,0 +1,17 @@
+# Scene 10 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1111. Please try again in 6m12.383999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 10
+Scene 10: Legacy and Hope
+Narrative Context: The story concludes with a reflection on the legacy of the Jewish people and their hopes for the future. This scene depicts a sense of closure and new beginnings.
+Visual Description: A bird's-eye view of a thriving community, with people of different ages and backgrounds walking together. The camera angle is high, looking down at the community to convey a sense of unity. The sun is shining, casting a warm glow.
+Style Notes: western comic style with a focus on detailed backgrounds and character interactions.
+Continuity: This scene concludes the story, showing the legacy of the Jewish people and their hopes for a brighter future.

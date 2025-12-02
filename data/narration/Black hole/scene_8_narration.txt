@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-Scientists stare in awe at the first image of a black hole on their computer screen. This moment is huge - it's the result of decades of research! They're finally seeing what they've been trying to understand for so long, and it's a major breakthrough.
+Scientists look up at the stars, feeling amazed and curious. They think about how black holes change our understanding of the universe. This moment is important because it shows how discoveries can inspire and surprise us.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 8
-Scene 8: The First Image of a Black Hole
-Narrative Context: This scene marks another major milestone in the story, as the Event Horizon Telescope (EHT) captures the first direct image of a black hole. It serves to illustrate the culmination of decades of research and the significance of this discovery.
-Visual Description: A close-up of a computer screen displaying the first image of a black hole, with a group of scientists looking at it in awe. The background is a blurred version of a research facility, with equipment and computers surrounding the scientists. The lighting is soft and muted, with a sense of wonder and discovery. The camera angle is close, emphasizing the image and the scientists' reactions.
-Style Notes: western comic with a focus on detailed computer screens and expressive character reactions
-Continuity: This scene connects to the next by highlighting the significance of the image and its impact on the scientific community.
+Scene 8: Understanding the Significance of Black Holes
+Narrative Context: The story begins to resolve, as scientists reflect on the significance of black holes and their impact on our understanding of the universe. This scene marks a moment of contemplation and realization, as the characters and the audience process the implications of the discoveries.
+Visual Description: A serene, outdoor scene depicts a group of scientists standing together, looking up at the stars, with a mix of expressions ranging from wonder to contemplation. The camera angle is a wide shot, capturing the peaceful atmosphere and the scientists' reflections. The color palette is soft, with a mix of blues and grays that convey a sense of calm and introspection.
+Style Notes: western comic style with an emphasis on atmospheric lighting and emotional expression.
+Continuity: This scene connects to the next by introducing the resolution of the story, as the scientists and the audience come to terms with the significance of black holes.

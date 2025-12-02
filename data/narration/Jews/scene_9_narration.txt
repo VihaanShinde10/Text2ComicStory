@@ -1,0 +1,17 @@
+# Scene 9 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1101. Please try again in 6m3.744s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 9
+Scene 9: Rebirth and Renewal
+Narrative Context: The Jewish people experience a rebirth and renewal, establishing a new state and rebuilding their lives. This scene depicts a hopeful and emotional moment in their history.
+Visual Description: A wide shot of the Israeli flag being raised, with people cheering and crying in the background. The sun is rising, casting a warm glow. People look hopeful and proud.
+Style Notes: western comic style with a focus on dynamic composition and vibrant colors.
+Continuity: This scene connects to the next by showing the establishment of a new state and the beginning of a new era.

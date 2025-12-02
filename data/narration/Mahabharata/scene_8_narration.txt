@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-The Pandavas stand amidst the ruins, looking at the fallen warriors. They're sad and quiet, thinking about what they've lost. This war has changed everything, and now they must face the future without many of their friends and family.
+Bhishma falls in battle, a tragic loss for the Kauravas. The Pandavas and Kauravas surround him, filled with sadness and respect. This brave warrior's sacrifice will be remembered, and his loyalty will inspire others to fight for what's right. The war rages on, with honor and duty at stake.
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 8
-Scene 8: The Aftermath of the War
-Narrative Context: The aftermath of the Kurukshetra War is a time of mourning and reflection for the survivors. This scene serves to highlight the emotional toll of the war on the characters.
-Visual Description: A somber, reflective scene, with the Pandavas standing amidst the ruins of the battlefield, looking at the bodies of the fallen warriors. The scene is set in a desolate, barren landscape, with a grey, overcast sky. The lighting is soft, with a focus on the characters' facial expressions, conveying their emotions. The color palette is muted, with a focus on greys and blues.
-Style Notes: western comic with emphasis on emotion and reflection
-Continuity: This scene connects to the next by showing the final moments of the story, with the death of Krishna and the ascent of the Pandavas to heaven.
+Scene 8: The Death of Bhishma
+Narrative Context: The story takes a tragic turn as Bhishma falls in battle, marking a significant loss for the Kauravas. This scene serves to introduce the themes of sacrifice and loyalty.
+Visual Description: A somber and emotional scene, with Bhishma lying on the battlefield, surrounded by the Pandavas and Kauravas, with a sense of sadness and respect. The camera angle is close-up, focusing on Bhishma's face and the characters' reactions, with a muted color palette and soft lighting conveying a sense of sorrow and loss.
+Style Notes: western comic with emphasis on emotional character moments and atmospheric lighting
+Continuity: This scene connects to the next by introducing the themes of sacrifice and loyalty, setting the stage for the ultimate victory of the Pandavas.

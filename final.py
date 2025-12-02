@@ -463,23 +463,27 @@ def main():
                         try:
                             result = build_video(
                                 images=st.session_state.comic_images,
-                                scene_audio=st.session_state.audio_paths,
+                                scene_audio=st.session_state.audio_paths,  # use stored audio paths
                                 out_dir=out_dir,
-                                title=st.session_state.page_info.get('title', reuse_topic),
-                                fps=30,
+                                title=st.session_state.page_info["title"],
+                                fps=30,                    # safe default FPS
                                 resolution=(w, h),
                                 crossfade_sec=0.3,
-                                min_scene_seconds=3.0,
+                                min_scene_seconds=3.0,     # safe default duration
                                 head_pad=0.15,
                                 tail_pad=0.15,
                                 bg_music_path=None,
-                                bg_music_volume=0.08
+                                bg_music_volume=0.08,
                             )
                             st.session_state.final_video = result["video_path"]
+                            st.session_state.subtitles_path = result.get("subtitles_path")
                             st.markdown('<div class="success-card">🎉 Video generated successfully from existing assets!</div>', unsafe_allow_html=True)
+                            if st.session_state.subtitles_path:
+                                st.success("💬 Subtitles generated for all narrated scenes!")
                             st.rerun()
                         except Exception as e:
                             st.markdown(f'<div class="error-card">❌ Error generating video: {str(e)}</div>', unsafe_allow_html=True)
+
                     else:
                         st.markdown('<div class="warning-card">⚠️ Please load images and audio first.</div>', unsafe_allow_html=True)
     else:
@@ -962,19 +966,40 @@ def main():
                             bg_music_volume=0.08
                         )
                         st.session_state.final_video = result["video_path"]
+                        st.session_state.subtitles_path = result.get("subtitles_path")
                         st.markdown('<div class="success-card">🎉 Video generated successfully!</div>', unsafe_allow_html=True)
-                        
+                        if st.session_state.subtitles_path:
+                            st.success("💬 Subtitles generated for all narrated scenes!")
+
                         if os.path.exists(st.session_state.final_video):
                             st.video(st.session_state.final_video)
                             
+                            # Video download
                             with open(st.session_state.final_video, "rb") as f:
                                 st.download_button(
                                     label="💾 Download Video (MP4)",
                                     data=f.read(),
                                     file_name=os.path.basename(st.session_state.final_video),
                                     mime="video/mp4",
-                                    use_container_width=True
+                                    key="download_video_btn",
+                                    width="stretch",
                                 )
+
+                            # NEW: Subtitles download (if available)
+                            if (
+                                "subtitles_path" in st.session_state
+                                and st.session_state.subtitles_path
+                                and os.path.exists(st.session_state.subtitles_path)
+                            ):
+                                with open(st.session_state.subtitles_path, "r", encoding="utf-8") as f:
+                                    st.download_button(
+                                        label="💬 Download Subtitles (SRT)",
+                                        data=f.read().encode("utf-8"),
+                                        file_name=os.path.basename(st.session_state.subtitles_path),
+                                        mime="text/plain",
+                                        key="download_srt_btn",
+                                        width="stretch",
+                                    )
                     except Exception as e:
                         st.markdown(f'<div class="error-card">❌ Error generating video: {str(e)}</div>', unsafe_allow_html=True)
                         logger.error(f"Video generation error: {str(e)}")
@@ -983,15 +1008,34 @@ def main():
         if hasattr(st.session_state, 'final_video') and os.path.exists(st.session_state.final_video):
             st.markdown("#### 🎥 Your Video:")
             st.video(st.session_state.final_video)
+
+            # Video download button
             with open(st.session_state.final_video, "rb") as f:
                 st.download_button(
                     label="💾 Download Video (MP4)",
                     data=f.read(),
                     file_name=os.path.basename(st.session_state.final_video),
                     mime="video/mp4",
-                    key="download_video_btn",
-                    width="stretch"
+                    key="download_video_btn_existing",
+                    width="stretch",
                 )
+
+            # NEW: Subtitle download
+            if (
+                "subtitles_path" in st.session_state
+                and st.session_state.subtitles_path
+                and os.path.exists(st.session_state.subtitles_path)
+            ):
+                with open(st.session_state.subtitles_path, "r", encoding="utf-8") as f:
+                    st.download_button(
+                        label="💬 Download Subtitles (SRT)",
+                        data=f.read().encode("utf-8"),
+                        file_name=os.path.basename(st.session_state.subtitles_path),
+                        mime="text/plain",
+                        key="download_srt_btn_existing",
+                        width="stretch",
+                    )
+
 # Call main function if script is run directly
 if __name__ == "__main__":
     main()

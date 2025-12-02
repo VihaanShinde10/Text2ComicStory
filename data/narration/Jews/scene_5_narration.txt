@@ -1,0 +1,17 @@
+# Scene 5 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1108. Please try again in 6m9.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 5
+Scene 5: Persecution and Resilience
+Narrative Context: The Jewish people face persecution and violence, testing their resilience and faith. This scene depicts a dramatic and emotional moment in their history.
+Visual Description: A close-up of a person being attacked, with a blurred background to convey a sense of chaos. The person looks scared and desperate. The camera angle is low, looking up at the attacker to convey a sense of powerlessness.
+Style Notes: western comic style with a focus on intense emotions and dramatic lighting.
+Continuity: This scene connects to the next by showing the consequences of the persecution and the resilience of the Jewish people.

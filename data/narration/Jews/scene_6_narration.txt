@@ -1,0 +1,17 @@
+# Scene 6 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1093. Please try again in 5m56.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 6
+Scene 6: Preservation of Culture
+Narrative Context: Despite the challenges, the Jewish people preserve their culture and traditions. This scene shows the importance of education and community.
+Visual Description: A warm and cozy scene of a family gathered around a table, with a rabbi teaching the children. The camera angle is intimate, looking in at the family to convey a sense of warmth.
+Style Notes: western comic style with a focus on character interactions and expressive facial expressions.
+Continuity: This scene connects to the next by showing the passing down of traditions and the importance of community.

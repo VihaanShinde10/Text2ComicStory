@@ -1,0 +1,17 @@
+# Scene 8 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1110. Please try again in 6m11.52s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 8
+Scene 8: Holocaust and Tragedy
+Narrative Context: The Jewish people face one of the darkest moments in their history, the Holocaust. This scene depicts a tragic and emotional moment in their history.
+Visual Description: A close-up of a person in a concentration camp, with a blurred background to convey a sense of despair. The person looks sad and desperate. The camera angle is low, looking up at the guard to convey a sense of powerlessness.
+Style Notes: western comic style with a focus on intense emotions and dramatic lighting.
+Continuity: This scene connects to the next by showing the consequences of the Holocaust and the resilience of the Jewish people.

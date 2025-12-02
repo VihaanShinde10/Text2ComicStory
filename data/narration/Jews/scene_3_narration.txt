@@ -1,0 +1,17 @@
+# Scene 3 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1105. Please try again in 6m7.2s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 3
+Scene 3: Exodus and Freedom
+Narrative Context: The Jewish people experience a significant event in their history, such as the Exodus from Egypt. This scene depicts the journey to freedom and the emotions that come with it.
+Visual Description: A wide shot of the Jewish people walking through the desert, with the Pyramids of Giza in the background. The sun is setting, casting a warm orange glow. People are smiling and looking hopeful.
+Style Notes: western comic style with a focus on dynamic composition and vibrant colors.
+Continuity: This scene connects to the next by showing the journey of the Jewish people and their quest for freedom.

@@ -1,0 +1,17 @@
+# Scene 2 Narration - Jews
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99320, Requested 1103. Please try again in 6m5.472s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 2
+Scene 2: Early Challenges
+Narrative Context: The Jewish people face their first challenges, including persecution and displacement. This scene shows the early struggles and the resilience of the community.
+Visual Description: A close-up of a family being forced to leave their home, with a Roman soldier in the background. The family looks worried and sad. The camera angle is low, looking up at the soldier to convey a sense of powerlessness.
+Style Notes: western comic style with a focus on character emotions and expressive facial expressions.
+Continuity: This scene connects to the next by showing the consequences of the challenges faced by the Jewish people.

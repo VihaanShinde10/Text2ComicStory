@@ -4,14 +4,14 @@
 **Tone:** engaging
 
 ## Narration Text
-Stephen Hawking studies complex equations on a blackboard, determined to unlock black hole secrets. His work on thermodynamics is a major breakthrough, changing our understanding of these mysterious objects and what happens to them over time.
+Scientists are waiting nervously at LIGO. They're about to detect gravitational waves, proof that black holes are real. The room is tense, with computers beeping and screens flashing. This moment is huge - it will change what we know about the universe!
 
 ==================================================
 
 ## Original Scene Prompt
 ## Scene 6
-Scene 6: Stephen Hawking and Black Hole Thermodynamics
-Narrative Context: This scene introduces Stephen Hawking and his work on black hole thermodynamics, highlighting his significant contributions to the field. It serves to illustrate the ongoing research and discoveries in black hole physics.
-Visual Description: A close-up of Stephen Hawking's face as he looks at a blackboard filled with complex equations, with a determined expression. The background is a blurred version of a university setting, with students and professors walking in the background. The lighting is soft and natural, with a sense of quiet contemplation. The camera angle is close, emphasizing Hawking's focus.
-Style Notes: western comic with a focus on detailed character expressions and subtle background elements
-Continuity: This scene connects to the next by highlighting Hawking's work and its significance in the development of black hole research.
+Scene 6: The Detection of Gravitational Waves
+Narrative Context: The story reaches a critical moment with the detection of gravitational waves by LIGO, confirming a key prediction of general relativity. This scene marks a major turning point, as it provides definitive proof of black holes' existence and nature.
+Visual Description: A tense, nighttime scene depicts scientists at the LIGO facility, surrounded by computer screens and equipment, with a look of anticipation and excitement. The camera angle is a close-up, highlighting the scientists' reactions and the data on the screens. The atmosphere is electric, with a dark color palette and bright, pulsing lighting that emphasizes the significance of the moment.
+Style Notes: western comic style with an emphasis on dramatic lighting and emotional expression.
+Continuity: This scene connects to the next by introducing the detection of gravitational waves, which will lead to further discoveries and a deeper understanding of black holes.

@@ -1,0 +1,17 @@
+# Scene 6 Narration - India
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98359, Requested 2607. Please try again in 13m54.624s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 6
+Scene 6: The British Colonial Era
+Narrative Context: The story takes a turn with the arrival of the British East India Company, marking the beginning of colonial rule in India. This scene highlights the exploitation of India's resources and the imposition of British rule.
+Visual Description: A dark and ominous shot of a British ship arriving in an Indian port, with British soldiers and merchants disembarking and looking around with a sense of superiority. The background shows a crowded and impoverished Indian city, with people looking on with a mix of fear and resentment. The sun is setting, casting a dark, foreboding shadow over the scene. The camera angle is from a low angle, looking up at the British, emphasizing their power and dominance.
+Style Notes: western comic style with a focus on dark, muted colors and dramatic lighting to convey the ominous and exploitative nature of colonial rule.
+Continuity: This scene follows the previous one by showing the disruption of Indian society and culture by external forces.

@@ -1,0 +1,17 @@
+# Scene 4 Narration - India
+
+**Style:** dramatic
+**Tone:** engaging
+
+## Narration Text
+Error generating narration: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k70p5pyze74bwy4hzn50f1v7` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98359, Requested 2604. Please try again in 13m52.031999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+==================================================
+
+## Original Scene Prompt
+## Scene 4
+Scene 4: Ashoka's Reign and the Spread of Buddhism
+Narrative Context: The story moves forward to the reign of Ashoka, a pivotal figure in Indian history who embraced Buddhism and spread it throughout his empire. This scene showcases Ashoka's transformation and his efforts to promote Buddhism.
+Visual Description: A wide shot of Ashoka standing in front of a large stupa, with a determined expression and a few Buddhist monks by his side. The background shows a vast, open landscape, with a few trees and hills visible. The sun is setting, casting a warm, orange glow over the scene. The camera angle is from a slight height, looking down on Ashoka, emphasizing his leadership.
+Style Notes: western comic style with a focus on bold lines, dynamic compositions, and a vibrant color palette to convey the energy and scope of Ashoka's reign.
+Continuity: This scene follows the previous one by showing the impact of Buddhism on Indian society and politics.

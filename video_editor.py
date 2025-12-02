@@ -2,6 +2,8 @@ import os
 from typing import List, Dict, Any, Optional, Tuple
 import numpy as np
 from PIL import Image
+import re
+
 
 # -------------------------------------------------
 # 🎬 MoviePy setup (supports MoviePy 2.x and 1.x)
@@ -156,6 +158,216 @@ def _apply_ken_burns_v1(clip, duration: float, scene_num: int, kb_zoom_start: fl
     zclip = zclip.set_position(pos_func)
     return mpe.CompositeVideoClip([bg, zclip]).set_duration(duration)
 
+def _format_srt_time(seconds: float) -> str:
+    """
+    Convert seconds (float) to SRT timestamp: HH:MM:SS,mmm
+    """
+    if seconds < 0:
+        seconds = 0
+    total_ms = int(round(seconds * 1000))
+    ms = total_ms % 1000
+    total_seconds = total_ms // 1000
+    s = total_seconds % 60
+    total_minutes = total_seconds // 60
+    m = total_minutes % 60
+    h = total_minutes // 60
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def _split_into_lines(text: str, max_len: int = 42) -> List[str]:
+    """
+    Soft-wrap long subtitle text into multiple lines (<= max_len chars)
+    without breaking words.
+    """
+    words = text.strip().split()
+    if not words:
+        return []
+
+    lines = []
+    current = []
+
+    for w in words:
+        candidate = (" ".join(current + [w])).strip()
+        if len(candidate) <= max_len:
+            current.append(w)
+        else:
+            if current:
+                lines.append(" ".join(current))
+            current = [w]
+
+    if current:
+        lines.append(" ".join(current))
+
+    return lines
+
+def _clean_narration_for_subtitles(raw: str) -> str:
+    """
+    Strip headings / metadata from narration markdown and return only
+    the spoken text for subtitles.
+    """
+    if not raw:
+        return ""
+
+    text = raw.replace("\r\n", "\n")
+
+    # 1) Try to grab only the "Narration Text" section
+    m = re.search(
+        r"##\s*Narration\s*Text\s*(.*?)(?:^=+|^##\s*Original Scene Prompt|^##\s*Narrative Context|\Z)",
+        text,
+        flags=re.IGNORECASE | re.DOTALL | re.MULTILINE,
+    )
+    if m:
+        section = m.group(1).strip()
+    else:
+        # Fallback: drop obvious metadata lines
+        lines = []
+        for line in text.split("\n"):
+            stripped = line.strip()
+
+            # Skip headings and meta
+            if stripped.startswith("#"):
+                continue
+            if stripped.lower().startswith("original scene prompt"):
+                continue
+            if stripped.lower().startswith("narrative context"):
+                continue
+            if set(stripped) <= {"=", "-"} and len(stripped) >= 3:
+                # ========, ----, etc
+                continue
+
+            lines.append(stripped)
+
+        section = "\n".join(lines).strip()
+
+    # Remove basic markdown formatting (**bold**, *italic*)
+    section = re.sub(r"\*\*(.*?)\*\*", r"\1", section)
+    section = re.sub(r"\*(.*?)\*", r"\1", section)
+
+    # Collapse multiple blank lines
+    section = re.sub(r"\n{2,}", "\n", section)
+
+    return section.strip()
+
+def _load_scene_narrations(title: str, num_scenes: int) -> Optional[List[str]]:
+    """
+    Load per-scene narration from:
+        data/narration/{title}/scene_{i}_narration.txt
+
+    Returns list of length num_scenes (missing files -> empty string),
+    or None if folder doesn't exist / nothing readable.
+    """
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    narr_dir = os.path.join(base_dir, "data", "narration", title)
+
+    if not os.path.isdir(narr_dir):
+        return None
+
+    narrations: List[str] = []
+
+    for i in range(1, num_scenes + 1):
+        txt_path = os.path.join(narr_dir, f"scene_{i}_narration.txt")
+        if os.path.exists(txt_path):
+            try:
+                with open(txt_path, "r", encoding="utf-8") as f:
+                    raw = f.read()
+                    narrations.append(_clean_narration_for_subtitles(raw))
+            except Exception:
+                narrations.append("")
+        else:
+            narrations.append("")
+
+    # If literally everything is empty, treat as missing
+    if all(not n for n in narrations):
+        return None
+
+    return narrations
+
+
+def generate_subtitles_srt(
+    srt_path: str,
+    timings: List[Dict[str, Any]],
+    narrations: List[str],
+) -> Optional[str]:
+    """
+    Generate an SRT file aligned with scene timings.
+
+    - timings: list of dicts with keys "scene", "start", "end"
+    - narrations: list where narrations[scene_index-1] is the text
+    """
+    if not timings or not narrations:
+        return None
+
+    # Sort timings by start time just to be safe
+    timings_sorted = sorted(timings, key=lambda t: t.get("start", 0.0))
+
+    lines: List[str] = []
+    block_index = 1
+
+    for t in timings_sorted:
+        scene_num = t.get("scene")
+        if not isinstance(scene_num, int):
+            continue
+
+        # Match narration to scene number (1-based index)
+        if scene_num < 1 or scene_num > len(narrations):
+            text = ""
+        else:
+            text = (narrations[scene_num - 1] or "").strip()
+
+        if not text:
+            # If no narration for this scene, skip subtitle block
+            continue
+
+        start = float(t.get("start", 0.0))
+        end = float(t.get("end", start))
+
+        start_str = _format_srt_time(start)
+        end_str = _format_srt_time(end)
+
+        # Try to make subtitles wide and limited to 3 lines max
+        max_lines = 3
+        best_lines = None
+
+        for width in [90, 100, 110, 120]:  # gradually increase allowed width
+            test_lines = _split_into_lines(text, max_len=width)
+            
+            if len(test_lines) <= max_lines:
+                best_lines = test_lines
+                break
+
+        # If still too many lines, fallback but keep full sentence structure
+        if best_lines is None:
+            best_lines = _split_into_lines(text, max_len=120)[:max_lines]
+
+        wrapped_lines = best_lines
+
+        # Subtitle styling (smaller font + clean overlay)
+        styled_lines = [
+            f"<font size='28' face='Arial' color='#FFFFFF' outline='2' outline-color='#000000'>{line}</font>"
+            for line in wrapped_lines
+        ]
+
+        block = [
+            str(block_index),
+            f"{start_str} --> {end_str}",
+            *styled_lines,
+            "",
+        ]
+
+        lines.extend(block)
+        block_index += 1
+
+    if block_index == 1:
+        # No usable subtitles
+        return None
+
+    os.makedirs(os.path.dirname(srt_path), exist_ok=True)
+
+    with open(srt_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+    return srt_path
+
 
 # -------------------------------------------------
 # 🎥 Main video build function
@@ -189,7 +401,11 @@ def build_video(
     _ensure_dir(out_dir)
     safe_title = title.replace('/', '_').replace('\\', '_')
     video_path = os.path.join(out_dir, f"{safe_title}.mp4")
-    
+
+    # NEW: subtitles-related
+    subtitles_path: Optional[str] = None
+    narrations = _load_scene_narrations(title, len(images))
+
     timings = []
     current_start = 0.0
     video_clips = []
@@ -363,6 +579,17 @@ def build_video(
         final_video.close()
     except:
         pass
+
+    # NEW: Generate subtitles (does NOT break video even if it fails)
+    try:
+        if narrations:
+            subtitles_path = os.path.join(out_dir, f"{safe_title}.srt")
+            subtitles_path = generate_subtitles_srt(subtitles_path, timings, narrations)
+        else:
+            subtitles_path = None
+    except Exception as e:
+        print(f"⚠️ Failed to generate subtitles: {e}")
+        subtitles_path = None
     
     print("🎉 Video generation complete:")
     print(f"   • Output: {video_path}")
@@ -370,5 +597,14 @@ def build_video(
     print(f"   • Duration: {current_start:.1f}s")
     print(f"   • Resolution: {resolution[0]}x{resolution[1]}")
     print(f"   • FPS: {fps}")
-    
-    return {"video_path": video_path, "timings": timings, "duration": current_start}
+    if subtitles_path:
+        print(f"   • Subtitles: {subtitles_path}")
+    else:
+        print("   • Subtitles: not generated")
+
+    return {
+        "video_path": video_path,
+        "timings": timings,
+        "duration": current_start,
+        "subtitles_path": subtitles_path,
+    }
